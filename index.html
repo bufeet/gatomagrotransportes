@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gato Magro Transportes | Excelência em Logística e Transporte B2B</title>
+    <meta name="description" content="Há mais de 40 anos conectando negócios através de soluções logísticas de alta performance. Especialistas em transporte automotivo, cadeia fria e carga geral.">
+    
+    <!-- Google Fonts: Inter para legibilidade corporativa -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <style>
+        :root {
+            /* Paleta Premium B2B */
+            --color-primary: #0A1128; /* Deep Navy */
+            --color-secondary: #1C2541; /* Lighter Navy */
+            --color-accent: #00A8E8; /* Tech Blue */
+            --color-accent-hover: #008CBA;
+            --color-text-light: #F8F9FA;
+            --color-text-muted: #ADB5BD;
+            --color-text-dark: #212529;
+            --color-bg-light: #F8F9FA;
+            --color-bg-white: #FFFFFF;
+            
+            /* Tipografia e Espaçamentos */
+            --font-main: 'Inter', sans-serif;
+            --section-padding: 100px 0;
+            --container-width: 1200px;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 16px;
+            --radius-pill: 50px;
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--color-text-dark);
+            background-color: var(--color-bg-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--color-primary);
+        }
+
+        p {
+            color: var(--color-text-muted);
+            font-size: 1.125rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 16px 32px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: var(--radius-pill); /* Atualizado para formato pílula */
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-bg-white);
+            box-shadow: 0 4px 14px rgba(0, 168, 232, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 168, 232, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-text-light);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-color: var(--color-text-light);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            padding: 6px 12px;
+            background-color: rgba(0, 168, 232, 0.1);
+            color: var(--color-accent);
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 32px 0; /* Mais espaçamento inicial para aspecto premium */
+            background-color: transparent; /* Transparente como na referência */
+            z-index: 1000;
+            border-bottom: none; /* Removida a borda */
+            transition: var(--transition-smooth);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--color-text-light);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            flex: 1;
+            justify-content: center; /* Centralizando o menu */
+        }
+
+        .nav-links a {
+            color: var(--color-text-muted);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-text-light);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            color: var(--color-text-light);
+            font-size: 2rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+            overflow: hidden;
+            background-color: var(--color-primary);
+            border-bottom-left-radius: 60px;
+            border-bottom-right-radius: 60px;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            /* Imagem atualizada para o contexto da referência (caminhão em rodovia com montanhas) */
+            background: url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Gradiente duplo: Escuro na esquerda para o texto e no topo para o menu, sumindo na direita */
+            background: 
+                linear-gradient(to right, rgba(10, 17, 40, 0.95) 0%, rgba(10, 17, 40, 0.8) 35%, rgba(10, 17, 40, 0) 70%),
+                linear-gradient(to bottom, rgba(10, 17, 40, 0.8) 0%, rgba(10, 17, 40, 0) 25%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 750px; /* Ajuste para melhor quebra de linha */
+            text-align: left;
+        }
+
+        .hero-title {
+            color: var(--color-text-light);
+            font-size: 4.5rem; /* Ligeiramente maior */
+            line-height: 1.1;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        .hero-title span {
+            color: var(--color-accent);
+        }
+
+        .hero-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.125rem;
+            margin-bottom: 40px;
+            max-width: 550px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 80px; /* Mais respiro antes dos status */
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 64px; /* Mais espaço entre os itens */
+            padding-top: 0;
+            border-top: none; /* Removida a linha separadora */
+        }
+
+        .stat-item h4 {
+            color: var(--color-text-light);
+            font-size: 2.5rem;
+            font-weight: 300; /* Peso mais leve para o número */
+            margin-bottom: 4px;
+            letter-spacing: -1px;
+        }
+
+        .stat-item p {
+            color: var(--color-text-light);
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        .about {
+            padding: var(--section-padding);
+            background-color: var(--color-bg-white);
+        }
+
+        .timeline-container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background-color: rgba(10, 17, 40, 0.1);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 60px;
+            width: 50%;
+            padding: 0 40px;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background-color: var(--color-accent);
+            border-radius: 50%;
+            z-index: 2;
+            box-shadow: 0 0 0 6px rgba(0, 168, 232, 0.2);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-dot {
+            right: -10px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: -10px;
+        }
+
+        .timeline-content {
+            background: var(--color-bg-light);
+            padding: 32px;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: var(--transition-smooth);
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-color: rgba(0, 168, 232, 0.2);
+        }
+
+        .timeline-year {
+            color: var(--color-accent);
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .timeline-title {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            color: var(--color-primary);
+        }
+
+        .about-values {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 80px;
+        }
+
+        .value-card {
+            text-align: center;
+            padding: 40px 24px;
+            background-color: var(--color-bg-light);
+            border-radius: var(--radius-md);
+        }
+
+        .value-card i {
+            font-size: 3rem;
+            color: var(--color-accent);
+            margin-bottom: 24px;
+        }
+
+        .services {
+            padding: var(--section-padding);
+            background-color: var(--color-bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .service-card {
+            background-color: var(--color-bg-white);
+            border-radius: var(--radius-md);
+            padding: 40px 32px;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.05);
+            z-index: 1;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-primary) 100%);
+            z-index: -1;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(10, 17, 40, 0.1);
+        }
+
+        .service-card:hover::before {
+            height: 100%;
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            background-color: rgba(0, 168, 232, 0.1);
+            color: var(--color-accent);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 24px;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover .service-icon {
+            background-color: rgba(255,255,255,0.1);
+            color: var(--color-bg-white);
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            transition: var(--transition-smooth);
+        }
+
+        .service-desc {
+            font-size: 1rem;
+            margin-bottom: 24px;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover .service-title,
+        .service-card:hover .service-desc {
+            color: var(--color-text-light);
+        }
+
+        .service-features {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 0;
+            margin-top: 0;
+        }
+
+        .service-card:hover .service-features {
+            max-height: 200px;
+            opacity: 1;
+            padding-top: 24px;
+            margin-top: 24px;
+        }
+
+        .service-features li {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .structure {
+            padding: var(--section-padding);
+            background-color: var(--color-primary);
+            color: var(--color-text-light);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1.5px, transparent 1.5px);
+            background-size: 28px 28px;
+            background-position: center;
+        }
+
+        .structure .section-title {
+            color: var(--color-text-light);
+        }
+
+        .structure .section-tag {
+            background-color: rgba(255,255,255,0.1);
+        }
+
+        .structure-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .structure-card {
+            background-color: var(--color-secondary);
+            padding: 40px;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: flex-start;
+            gap: 24px;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: var(--transition-smooth);
+        }
+
+        .structure-card:hover {
+            border-color: var(--color-accent);
+            transform: translateY(-5px);
+        }
+
+        .structure-icon {
+            font-size: 3rem;
+            color: var(--color-accent);
+            flex-shrink: 0;
+        }
+
+        .structure-content h3 {
+            color: var(--color-text-light);
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        .faq {
+            padding: var(--section-padding);
+            background-color: var(--color-bg-white);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .accordion-item {
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            margin-bottom: 16px;
+        }
+
+        .accordion-header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            text-align: left;
+            font-family: inherit;
+        }
+
+        .accordion-icon {
+            font-size: 1.5rem;
+            color: var(--color-accent);
+            transition: transform 0.3s ease;
+        }
+
+        .accordion-item.active .accordion-icon {
+            transform: rotate(45deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out, padding 0.4s ease;
+        }
+
+        .accordion-item.active .accordion-content {
+            padding-bottom: 24px;
+        }
+
+        /* --- CLIENTS SECTION (MARQUEE) --- */
+        .clients-section {
+            padding: 48px 0;
+            background-color: var(--color-bg-white);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .clients-title {
+            text-align: center;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-text-muted);
+            margin-bottom: 32px;
+            font-weight: 600;
+        }
+
+        .marquee-wrapper {
+            display: flex;
+            overflow: hidden;
+            user-select: none;
+            /* Máscara em degradê para um efeito de fade nas bordas laterais */
+            -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+
+        .marquee-content {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            min-width: 100%;
+            gap: 64px;
+            padding-right: 64px;
+            animation: scrollX 60s linear infinite; /* VELOCIDADE REDUZIDA (de 30s para 60s) */
+        }
+
+        .marquee-wrapper:hover .marquee-content {
+            animation-play-state: paused;
+        }
+
+        .client-logo {
+            max-width: 140px;
+            max-height: 50px;
+            object-fit: contain;
+            /* Estilo padrão: Desbotado e em escala de cinza */
+            filter: grayscale(100%) opacity(40%);
+            transition: var(--transition-smooth);
+            cursor: pointer;
+        }
+
+        .client-logo:hover {
+            /* Retorna à cor original no Hover */
+            filter: grayscale(0%) opacity(100%);
+        }
+
+        @keyframes scrollX {
+            from { transform: translateX(0); }
+            to { transform: translateX(-100%); }
+        }
+
+        /* --- CONTATO SECTION REFATORADA --- */
+        .contact {
+            padding: var(--section-padding);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-bg {
+            position: absolute;
+            top: -20%; /* Espaço extra para o parallax */
+            left: 0;
+            width: 100%;
+            height: 140%; /* Altura extra para o parallax */
+            z-index: 1;
+            /* Imagem premium corporativa e dark para a área de contato */
+            background: url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+
+        .contact-bg::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(10, 17, 40, 0.90); /* Overlay escura para garantir excelente contraste com o formulário */
+        }
+
+        .contact .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            background-color: var(--color-bg-white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            /* Sombra aprofundada para criar o efeito 3D em relação ao fundo premium */
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+        }
+
+        .contact-info {
+            background-color: var(--color-primary);
+            color: var(--color-text-light);
+            padding: 64px;
+        }
+
+        .contact-info h3 {
+            color: var(--color-text-light);
+            font-size: 2rem;
+            margin-bottom: 24px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--color-accent);
+            margin-top: 4px;
+        }
+
+        .info-item p {
+            color: rgba(255,255,255,0.8);
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        .info-item h4 {
+            color: var(--color-text-light);
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+        }
+
+        .contact-form {
+            padding: 64px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--color-primary);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 16px;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+            background-color: var(--color-bg-light);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 3px rgba(0, 168, 232, 0.1);
+            background-color: var(--color-bg-white);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* --- FOOTER REFATORADO --- */
+        footer {
+            background-color: #050914;
+            color: var(--color-text-muted);
+            padding: 80px 0 24px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 64px;
+            margin-bottom: 64px;
+        }
+
+        .footer-brand .logo {
+            margin-bottom: 16px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        .social-links a {
+            font-size: 1.5rem;
+            color: var(--color-text-muted);
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--color-accent);
+        }
+
+        .footer-title {
+            color: var(--color-text-light);
+            font-size: 1.2rem;
+            margin-bottom: 24px;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--color-accent);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 24px;
+            display: flex;
+            justify-content: center; /* Centralizado conforme instrução */
+            align-items: center;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        /* Classes auxiliares para responsividade de botões */
+        .desktop-cta { display: inline-flex; }
+        .mobile-cta { display: none !important; }
+        .btn-mobile-form { display: none !important; }
+
+        @media (max-width: 1024px) {
+            .hero-title { font-size: 3.5rem; }
+            .structure-grid { grid-template-columns: 1fr; }
+            .contact-wrapper { grid-template-columns: 1fr; }
+            .contact-info, .contact-form { padding: 40px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 76px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 76px);
+                background-color: rgba(10, 17, 40, 0.98);
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                transition: var(--transition-smooth);
+            }
+            .nav-links.active { left: 0; }
+            .mobile-menu-btn { display: block; }
+            
+            /* Troca do botão do menu no mobile */
+            .desktop-cta { display: none !important; }
+            .mobile-cta { display: inline-flex !important; margin-top: 24px; }
+            
+            /* Correção do espaçamento no Hero Section (Evita colisão no topo e dá respiro no final) */
+            .hero { 
+                padding-top: 140px; 
+                padding-bottom: 80px; 
+                align-items: flex-start; /* Evita que o centro da tela empurre o texto para o topo */
+            }
+            .hero-title { font-size: 2.5rem; margin-top: 20px; }
+            .hero-actions { flex-direction: column; }
+            .hero-stats { flex-direction: column; gap: 24px; margin-top: 40px; }
+            
+            .timeline-container::before { left: 30px; }
+            .timeline-item { width: 100%; padding-left: 80px; padding-right: 0; }
+            .timeline-item:nth-child(odd), .timeline-item:nth-child(even) { left: 0; text-align: left; }
+            .timeline-item:nth-child(odd) .timeline-dot, .timeline-item:nth-child(even) .timeline-dot { left: 20px; }
+            
+            .about-values { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            
+            .section-padding { padding: 64px 0; }
+            .section-title { font-size: 2rem; }
+
+            /* Ajuste do Marquee em Telas Menores */
+            .marquee-content { gap: 40px; padding-right: 40px; }
+            .client-logo { max-width: 100px; max-height: 40px; }
+
+            /* Lógica do formulário no mobile (Seção Contato) */
+            .btn-mobile-form { display: inline-flex !important; margin-top: 32px; width: 100%; }
+            .contact-wrapper:not(.show-form) .contact-form { display: none; }
+            .contact-wrapper.show-form .contact-info { display: none; }
+            .contact-wrapper.show-form .contact-form { display: block; padding: 40px 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                GATO MAGRO
+            </a>
+            <nav class="nav-links">
+                <a href="#sobre">Trajetória</a>
+                <a href="#servicos">Especialidades</a>
+                <a href="#estrutura">Estrutura</a>
+                <a href="#faq">FAQ</a>
+                <!-- Novo botão inserido para mobile -->
+                <a href="#contato" class="btn btn-primary mobile-cta" style="padding: 12px 32px; font-size: 0.875rem;">FALAR COM ESPECIALISTA</a>
+            </nav>
+            <div style="display: flex; align-items: center; gap: 16px;">
+                <a href="#contato" class="btn btn-outline desktop-cta" style="padding: 10px 24px; font-size: 0.75rem; letter-spacing: 1px;">FALAR COM ESPECIALISTA</a>
+                <button class="mobile-menu-btn">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="container relative">
+                <div class="hero-content">
+                    <h1 class="hero-title gsap-hero">Inteligência<br>Operacional em<br><span>Logística B2B</span></h1>
+                    <p class="hero-subtitle gsap-hero">Conectamos a indústria ao mercado através de infraestrutura robusta, frota sustentável Euro 5 e mais de 4 décadas de expertise em transportes de alta complexidade.</p>
+                    
+                    <div class="hero-actions gsap-hero">
+                        <a href="#contato" class="btn btn-primary" style="font-size: 0.875rem;">
+                            SOLICITAR COTAÇÃO CORPORATIVA <i class="ph ph-arrow-right" style="margin-left: 4px;"></i>
+                        </a>
+                        <a href="#servicos" class="btn btn-outline" style="font-size: 0.875rem;">
+                            CONHECER OPERAÇÕES
+                        </a>
+                    </div>
+
+                    <div class="hero-stats gsap-hero">
+                        <div class="stat-item">
+                            <h4>40+</h4>
+                            <p>Anos de<br>Tradição</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>100%</h4>
+                            <p>Frota Sustentável<br>(S-10/Euro5)</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>24/7</h4>
+                            <p>Monitoramento<br>e Escolta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOVA SEÇÃO: CLIENTES E PARCEIROS (MARQUEE) -->
+        <section id="clientes" class="clients-section">
+            <h4 class="clients-title gsap-fade">Empresas que confiam em nossa operação</h4>
+            <div class="marquee-wrapper">
+                <!-- Conteúdo original da animação -->
+                <div class="marquee-content">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Honda.svg/250px-Honda.svg.png" alt="Honda" class="client-logo" title="Honda Automóveis do Brasil">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Motor_Company_logo.svg/250px-Hyundai_Motor_Company_logo.svg.png" alt="Hyundai" class="client-logo" title="Hyundai Motor Brasil">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Motor_Company_logo.svg/250px-Hyundai_Motor_Company_logo.svg.png" alt="Hyundai Transys" class="client-logo" title="Hyundai Transys Fabricação de Autopeças">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Fiat_Chrysler_Automobiles_logo.svg/250px-Fiat_Chrysler_Automobiles_logo.svg.png" alt="FCA Fiat Chrysler" class="client-logo" title="FCA Fiat Chrysler">
+                    <img src="https://upload.wikimedia.org/wikipedia/pt/thumb/5/59/Logo_Unilever.svg/120px-Logo_Unilever.svg.png" alt="Unilever" class="client-logo" title="Unilever Brasil">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Danone_2004_logo.png/250px-Danone_2004_logo.png" alt="Danone" class="client-logo" title="Danone LTDA">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Havan_logo.svg/250px-Havan_logo.svg.png" alt="Havan" class="client-logo" title="Havan">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Assa%C3%AD_Atacadista_logo_2024.svg/250px-Assa%C3%AD_Atacadista_logo_2024.svg.png" alt="Assaí" class="client-logo" title="Assaí Atacadista">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Logotipo_da_Caoa.svg/250px-Logotipo_da_Caoa.svg.png" alt="CAOA" class="client-logo" title="CAOA Montadora">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Ambev_logo.svg/250px-Ambev_logo.svg.png" alt="Ambev" class="client-logo" title="Ambev">
+                </div>
+                <!-- Conteúdo duplicado para criar o loop infinito contínuo -->
+                <div class="marquee-content" aria-hidden="true">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Honda.svg/250px-Honda.svg.png" alt="Honda" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Motor_Company_logo.svg/250px-Hyundai_Motor_Company_logo.svg.png" alt="Hyundai" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Motor_Company_logo.svg/250px-Hyundai_Motor_Company_logo.svg.png" alt="Hyundai Transys" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Fiat_Chrysler_Automobiles_logo.svg/250px-Fiat_Chrysler_Automobiles_logo.svg.png" alt="FCA Fiat Chrysler" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/pt/thumb/5/59/Logo_Unilever.svg/120px-Logo_Unilever.svg.png" alt="Unilever" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Danone_2004_logo.png/250px-Danone_2004_logo.png" alt="Danone" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Havan_logo.svg/250px-Havan_logo.svg.png" alt="Havan" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Assa%C3%AD_Atacadista_logo_2024.svg/250px-Assa%C3%AD_Atacadista_logo_2024.svg.png" alt="Assaí" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Logotipo_da_Caoa.svg/250px-Logotipo_da_Caoa.svg.png" alt="CAOA" class="client-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Ambev_logo.svg/250px-Ambev_logo.svg.png" alt="Ambev" class="client-logo">
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="container">
+                <div class="section-header gsap-fade">
+                    <span class="section-tag">Nossa Trajetória</span>
+                    <h2 class="section-title">Evolução que Impulsiona o Mercado</h2>
+                    <p style="max-width: 600px; margin: 0 auto;">Desde 1978, construímos uma base sólida focada em segurança, adaptação rápida e parcerias duradouras com líderes da indústria.</p>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">1978</div>
+                            <h3 class="timeline-title">O Início Operacional</h3>
+                            <p>Fundação das operações no modal rodoviário, estabelecendo os pilares de comprometimento e pontualidade que definem nossa cultura até hoje.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">1994 - 1997</div>
+                            <h3 class="timeline-title">Pioneirismo Automotivo</h3>
+                            <p>Início do transporte de veículos 0km, tornando-se parceiro estratégico e pioneiro na operação logística de uma das maiores montadoras japonesas no Brasil.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2016 - 2018</div>
+                            <h3 class="timeline-title">Consolidação de Market Share</h3>
+                            <p>Alcance de 10% de participação nacional nas operações da montadora parceira e expansão estratégica para atendimento das principais locadoras de veículos do país.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2020</div>
+                            <h3 class="timeline-title">Agilidade e Diversificação</h3>
+                            <p>Resposta rápida às demandas do mercado com a criação da divisão de Cadeia Fria, expandindo a frota refrigerada em 900% em tempo recorde para garantir abastecimento nacional.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-values gsap-fade">
+                    <div class="value-card">
+                        <i class="ph-duotone ph-target"></i>
+                        <h3>Nossa Missão</h3>
+                        <p>Elevar o padrão da logística nacional, entregando excelência, transparência e previsibilidade para garantir a continuidade dos negócios de nossos parceiros.</p>
+                    </div>
+                    <div class="value-card">
+                        <i class="ph-duotone ph-binoculars"></i>
+                        <h3>Nossa Visão</h3>
+                        <p>Ser a parceira logística definitiva e referência em confiabilidade no mercado B2B, reconhecida pela infraestrutura impecável e inovação contínua.</p>
+                    </div>
+                    <div class="value-card">
+                        <i class="ph-duotone ph-handshake"></i>
+                        <h3>Nossos Valores</h3>
+                        <p>Comprometimento absoluto, valorização humana, eficiência operacional, relações pautadas na simplicidade e busca incessante pela melhoria contínua.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="services">
+            <div class="container">
+                <div class="section-header gsap-fade">
+                    <span class="section-tag">Especialidades Operacionais</span>
+                    <h2 class="section-title">Soluções Logísticas de Alta Complexidade</h2>
+                    <p style="max-width: 700px; margin: 0 auto;">Desenvolvemos operações customizadas para demandas corporativas rigorosas, garantindo integridade e SLA em todo o território nacional.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card gsap-slide-up">
+                        <div class="service-icon"><i class="ph-duotone ph-car-profile"></i></div>
+                        <h3 class="service-title">Logística Automotiva Dedicada</h3>
+                        <p class="service-desc">Transporte especializado de veículos 0km e seminovos para montadoras e grandes frotistas.</p>
+                        <ul class="service-features">
+                            <li><i class="ph-bold ph-check-circle"></i> Carretas cegonheiras de última geração (23m)</li>
+                            <li><i class="ph-bold ph-check-circle"></i> Homologação em líderes do mercado</li>
+                            <li><i class="ph-bold ph-check-circle"></i> Alta capacidade de escoamento</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card gsap-slide-up">
+                        <div class="service-icon"><i class="ph-duotone ph-thermometer-cold"></i></div>
+                        <h3 class="service-title">Operações de Cadeia Fria</h3>
+                        <p class="service-desc">Transporte termicamente controlado e rastreado para produtos perecíveis e sensíveis.</p>
+                        <ul class="service-features">
+                            <li><i class="ph-bold ph-check-circle"></i> Controle rigoroso até -30°C</li>
+                            <li><i class="ph-bold ph-check-circle"></i> Higienização de alto padrão</li>
+                            <li><i class="ph-bold ph-check-circle"></i> Manutenção preventiva constante</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card gsap-slide-up">
+                        <div class="service-icon"><i class="ph-duotone ph-package"></i></div>
+                        <h3 class="service-title">Carga Seca e Granel Corporativa</h3>
+                        <p class="service-desc">Escoamento em larga escala de produtos industriais, alimentícios não perecíveis e agronegócio.</p>
+                        <ul class="service-features">
+                            <li><i class="ph-bold ph-check-circle"></i> Frotas adequadas para alto volume</li>
+                            <li><i class="ph-bold ph-check-circle"></i> Carga fechada (Lotação exclusiva)</li>
+                            <li><i class="ph-bold ph-check-circle"></i> Proteção contra perdas na movimentação</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="estrutura" class="structure">
+            <div class="container">
+                <div class="section-header gsap-fade">
+                    <span class="section-tag">Capacidade Instalada</span>
+                    <h2 class="section-title">Infraestrutura que Garante Resultados</h2>
+                    <p style="max-width: 600px; margin: 0 auto; color: var(--color-text-muted);">Investimos continuamente em ativos de alto desempenho para oferecer previsibilidade e segurança inegociável à sua cadeia de suprimentos.</p>
+                </div>
+
+                <div class="structure-grid">
+                    <div class="structure-card gsap-slide-up">
+                        <div class="structure-icon"><i class="ph-duotone ph-leaf"></i></div>
+                        <div class="structure-content">
+                            <h3>Frota Própria e Sustentável</h3>
+                            <p style="color: var(--color-text-muted);">Operamos exclusivamente com caminhões de ponta (ex: Volvo Globetrotter 460). 100% da frota utiliza tecnologia EURO5 (ARLA-32) e Diesel S-10, minimizando o impacto ambiental e maximizando a eficiência.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="structure-card gsap-slide-up">
+                        <div class="structure-icon"><i class="ph-duotone ph-shield-check"></i></div>
+                        <div class="structure-content">
+                            <h3>Gestão de Risco Avançada</h3>
+                            <p style="color: var(--color-text-muted);">Sua carga blindada. Possuímos gerenciamento de risco terceirizado especializado, seguros completos (RCTR-C e RCFD-C) e controle rigoroso de jornada e velocidade dos condutores.</p>
+                        </div>
+                    </div>
+
+                    <div class="structure-card gsap-slide-up">
+                        <div class="structure-icon"><i class="ph-duotone ph-map-pin-line"></i></div>
+                        <div class="structure-content">
+                            <h3>Hub Logístico Estratégico</h3>
+                            <p style="color: var(--color-text-muted);">Matriz em Sumaré/SP, em condomínio fechado de alta segurança, com pátio de 2.400m², posto de abastecimento interno e fácil acesso às principais rodovias do país. Filiais em SP e GO.</p>
+                        </div>
+                    </div>
+
+                    <div class="structure-card gsap-slide-up">
+                        <!-- Ícone corrigido para garantir exibição (voltando para um icone base testado: ph-satellite) -->
+                        <div class="structure-icon"><i class="ph-duotone ph-satellite"></i></div>
+                        <div class="structure-content">
+                            <h3>Tecnologia e Rastreamento</h3>
+                            <p style="color: var(--color-text-muted);">Visibilidade total da operação. Todos os veículos possuem rastreamento via satélite em tempo real, suportados por uma equipe de SAC dedicada a fornecer o posicionamento exato da sua carga.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <div class="container">
+                <div class="section-header gsap-fade">
+                    <span class="section-tag">Dúvidas Frequentes</span>
+                    <h2 class="section-title">Transparência Comercial</h2>
+                </div>
+
+                <div class="faq-container">
+                    <div class="accordion-item gsap-slide-up">
+                        <button class="accordion-header">
+                            Qual a área de cobertura das operações?
+                            <i class="ph-bold ph-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Temos autorização e capacidade para atuação em todo o território nacional. Para transporte de veículos 0km, cobrimos todo o Brasil (exceto região Sul). As operações de carga seca, granel e refrigerados têm cobertura nacional irrestrita.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item gsap-slide-up">
+                        <button class="accordion-header">
+                            A Gato Magro transporta cargas fracionadas ou mudanças?
+                            <i class="ph-bold ph-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Não. Nosso foco é 100% voltado ao mercado corporativo (B2B), operando exclusivamente no modelo de Carga Fechada (Lotação), garantindo a exclusividade, segurança e integridade do volume contratado pelo cliente.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item gsap-slide-up">
+                        <button class="accordion-header">
+                            Como é garantida a segurança da mercadoria?
+                            <i class="ph-bold ph-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Trabalhamos com gerenciamento de risco terceirizado profissional, frota 100% rastreada via satélite em tempo real, monitoramento de jornada dos motoristas e apólices robustas de seguro (RCTR-C e RCFD-C) cobrindo acidentes e roubos.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item gsap-slide-up">
+                        <button class="accordion-header">
+                            Qual o perfil da frota utilizada?
+                            <i class="ph-bold ph-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Possuímos frota própria, composta por equipamentos modernos (como cavalos mecânicos Volvo Globetrotter). Nossa política de renovação é estrita e 100% da frota utiliza tecnologia EURO5 (ARLA-32), reforçando nosso compromisso ambiental e eficiência mecânica.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECÃO CONTATO COM NOVA IMAGEM E PARALLAX -->
+        <section id="contato" class="contact">
+            <div class="contact-bg"></div>
+            <div class="container">
+                <div class="contact-wrapper gsap-fade">
+                    <div class="contact-info">
+                        <h3>Pronto para escalar sua logística?</h3>
+                        <p style="margin-bottom: 40px;">Fale com nossos especialistas. Desenhamos a solução exata para o escoamento seguro e eficiente da sua produção.</p>
+                        
+                        <div class="info-item">
+                            <i class="ph-fill ph-map-pin"></i>
+                            <div>
+                                <h4>Matriz / Hub Central</h4>
+                                <p>Rua Ipê Amarelo, 210<br>Condomínio Empresarial Veccon Zeta<br>Sumaré - SP | CEP: 13178-544</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph-fill ph-phone-call"></i>
+                            <div>
+                                <h4>Atendimento Comercial</h4>
+                                <p>(19) 2222-2180</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="ph-fill ph-envelope-simple"></i>
+                            <div>
+                                <h4>E-mail Corporativo</h4>
+                                <p>comercial@gatomagro.com.br</p>
+                            </div>
+                        </div>
+
+                        <!-- Botão para mobile que substitui o card de info pelo formulário -->
+                        <button id="btn-show-form-mobile" class="btn btn-outline btn-mobile-form">
+                            PREENCHER FORMULÁRIO <i class="ph-bold ph-arrow-right"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form onsubmit="event.preventDefault(); alert('Em um ambiente de produção, este formulário enviaria os dados para o CRM da Gato Magro Transportes.');">
+                            <div class="form-group">
+                                <label class="form-label" for="nome">Nome Completo</label>
+                                <input type="text" id="nome" class="form-control" required placeholder="Seu nome">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="empresa">Empresa</label>
+                                <input type="text" id="empresa" class="form-control" required placeholder="Nome da sua empresa">
+                            </div>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                                <div class="form-group">
+                                    <label class="form-label" for="email">E-mail Corporativo</label>
+                                    <input type="email" id="email" class="form-control" required placeholder="seu@email.com.br">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="telefone">Telefone / WhatsApp</label>
+                                    <input type="tel" id="telefone" class="form-control" required placeholder="(00) 00000-0000">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="mensagem">Detalhes da Operação (Opcional)</label>
+                                <textarea id="mensagem" class="form-control" placeholder="Tipo de carga, rotas frequentes, volume estimado..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Solicitar Contato Comercial <i class="ph-bold ph-paper-plane-right"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo" style="display: inline-flex;">
+                        <i class="ph-fill ph-truck"></i>
+                        GATO MAGRO
+                    </a>
+                    <p style="font-size: 0.95rem; margin-top: 16px;">Desde 1978 elevando o padrão do transporte rodoviário no Brasil através de segurança, sustentabilidade e inovação tecnológica.</p>
+                    
+                    <!-- Redes sociais reposicionadas para cá -->
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Unidades</h4>
+                    <ul class="footer-links">
+                        <li><strong>Matriz:</strong> Sumaré - SP</li>
+                        <li><strong>Filial:</strong> São Caetano do Sul - SP</li>
+                        <li><strong>Filial:</strong> Catalão - GO</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Links Úteis</h4>
+                    <ul class="footer-links">
+                        <li><a href="#sobre">Trajetória</a></li>
+                        <li><a href="#servicos">Especialidades</a></li>
+                        <li><a href="#estrutura">Estrutura</a></li>
+                        <li><a href="#contato">Trabalhe Conosco</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <!-- Informações centralizadas -->
+                <p>Feito por João Leite &copy; 2026 Gato Magro Transportes LTDA. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", (event) => {
+            // Registrar ScrollTrigger
+            gsap.registerPlugin(ScrollTrigger);
+
+            // Menu Mobile Toggle
+            const mobileBtn = document.querySelector('.mobile-menu-btn');
+            const navLinks = document.querySelector('.nav-links');
+            const menuIcon = mobileBtn.querySelector('i');
+
+            mobileBtn.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                if (navLinks.classList.contains('active')) {
+                    menuIcon.classList.replace('ph-list', 'ph-x');
+                } else {
+                    menuIcon.classList.replace('ph-x', 'ph-list');
+                }
+            });
+
+            // Fechar menu mobile ao clicar num link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    menuIcon.classList.replace('ph-x', 'ph-list');
+                });
+            });
+
+            // Header Background no Scroll
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.style.padding = '16px 0';
+                    header.style.backgroundColor = 'rgba(10, 17, 40, 0.98)';
+                    header.style.backdropFilter = 'blur(10px)';
+                    header.style.borderBottom = '1px solid rgba(255, 255, 255, 0.05)';
+                } else {
+                    header.style.padding = '32px 0';
+                    header.style.backgroundColor = 'transparent';
+                    header.style.backdropFilter = 'none';
+                    header.style.borderBottom = 'none';
+                }
+            });
+
+            // Lógica do Accordion (FAQ)
+            const accordions = document.querySelectorAll('.accordion-item');
+            accordions.forEach(acc => {
+                const header = acc.querySelector('.accordion-header');
+                const content = acc.querySelector('.accordion-content');
+                
+                header.addEventListener('click', () => {
+                    const isActive = acc.classList.contains('active');
+                    
+                    // Fecha todos
+                    accordions.forEach(a => {
+                        a.classList.remove('active');
+                        a.querySelector('.accordion-content').style.maxHeight = null;
+                    });
+
+                    // Se não estava ativo, abre
+                    if (!isActive) {
+                        acc.classList.add('active');
+                        content.style.maxHeight = content.scrollHeight + "px";
+                    }
+                });
+            });
+
+            // Lógica para mostrar formulário de contato no mobile
+            const btnShowFormMobile = document.getElementById('btn-show-form-mobile');
+            if (btnShowFormMobile) {
+                btnShowFormMobile.addEventListener('click', () => {
+                    const contactWrapper = document.querySelector('.contact-wrapper');
+                    contactWrapper.classList.add('show-form');
+                    // Scroll suave para garantir que o formulário apareça bem na tela
+                    setTimeout(() => {
+                        contactWrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }, 100);
+                });
+            }
+
+            // --- ANIMAÇÕES GSAP ---
+
+            // Animação inicial Hero
+            const tlHero = gsap.timeline();
+            tlHero.fromTo('.gsap-hero', 
+                { y: 30, opacity: 0 },
+                { y: 0, opacity: 1, duration: 1, stagger: 0.2, ease: "power3.out", delay: 0.2 }
+            );
+
+            // Efeito Parallax no Background do Hero
+            gsap.to('.hero-bg', {
+                yPercent: 30,
+                ease: "none",
+                scrollTrigger: {
+                    trigger: ".hero",
+                    start: "top top",
+                    end: "bottom top",
+                    scrub: true
+                }
+            });
+            
+            // Efeito Parallax adicionado no Background do Contato
+            gsap.to('.contact-bg', {
+                yPercent: 20, // Move o background suavemente baseado no scroll
+                ease: "none",
+                scrollTrigger: {
+                    trigger: ".contact",
+                    start: "top bottom",
+                    end: "bottom top",
+                    scrub: true
+                }
+            });
+
+            // Animações Fade-in Padrão
+            gsap.utils.toArray('.gsap-fade').forEach(element => {
+                gsap.fromTo(element, 
+                    { opacity: 0, y: 30 },
+                    { 
+                        opacity: 1, 
+                        y: 0, 
+                        duration: 0.8, 
+                        ease: "power2.out",
+                        scrollTrigger: {
+                            trigger: element,
+                            start: "top 85%",
+                            toggleActions: "play none none reverse"
+                        }
+                    }
+                );
+            });
+
+            // Animações Slide-up em grupo (Timeline, Cards)
+            const slideGroups = ['.services-grid', '.structure-grid', '.faq-container'];
+            
+            slideGroups.forEach(selector => {
+                const container = document.querySelector(selector);
+                if (container) {
+                    const items = container.querySelectorAll('.gsap-slide-up');
+                    gsap.fromTo(items, 
+                        { opacity: 0, y: 50 },
+                        { 
+                            opacity: 1, 
+                            y: 0, 
+                            duration: 0.6, 
+                            stagger: 0.15,
+                            ease: "power2.out",
+                            scrollTrigger: {
+                                trigger: container,
+                                start: "top 80%",
+                                toggleActions: "play none none reverse"
+                            }
+                        }
+                    );
+                }
+            });
+
+            // Animação Específica para a Timeline (Aparece uma vez e não some rápido demais)
+            const timelineItems = gsap.utils.toArray('.timeline-item');
+            
+            timelineItems.forEach(item => {
+                // 1. Entrada (Aparece na tela de baixo pra cima de forma mais lenta)
+                gsap.fromTo(item, 
+                    { opacity: 0, y: 50 },
+                    { 
+                        opacity: 1, 
+                        y: 0, 
+                        duration: 1.2, /* Tempo ampliado para suavizar o fade in (de 0.6s para 1.2s) */
+                        ease: "power2.out",
+                        scrollTrigger: {
+                            trigger: item,
+                            start: "top 85%",
+                            once: true /* Garante que o efeito de entrada ocorra apenas uma vez */
+                        }
+                    }
+                );
+                
+                // O efeito scrub de fade-out que fazia os cards desaparecerem na metade de 
+                // cima da tela foi removido a pedido, mantendo a timeline completamente visível.
+            });
+        });
+    </script>
+</body>
+</html>
